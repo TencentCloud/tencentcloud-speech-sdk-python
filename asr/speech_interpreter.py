@@ -98,7 +98,7 @@ MESSAGE_TYPE_SUBTITLE_RESPONSE = "TranslationSubtitleResponse"
 MESSAGE_TYPE_SUBTITLE_END = "TranslationSubtitleEnd"
 MESSAGE_TYPE_TTS_SENTENCE_START = "TTSSentenceStart"
 MESSAGE_TYPE_SENTENCE_SKIPPED = "TranslationSentenceSkipped"
-MESSAGE_TYPE_SESSION_UPDATED = "session_updated"
+MESSAGE_TYPE_SESSION_UPDATED = "SessionUpdated"
 END_REASON_SENSITIVE = "sensitive"
 
 
